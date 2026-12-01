@@ -11,7 +11,7 @@ A free macOS menu bar app that tells you when an Apple Store near you has the iP
 
 ## Install
 
-1. Download `Duo Tracker.dmg` from the [Releases](../../releases) page.
+1. Download [DuoTracker.dmg](https://github.com/filmjeff/DuoTracker/releases/latest/download/DuoTracker.dmg).
 2. Open it and drag Duo Tracker to Applications.
 3. Open Duo Tracker. It lives in the menu bar: look for the phone icon, then pick your country and postal code.
 
