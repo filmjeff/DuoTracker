@@ -48,3 +48,7 @@ This builds the app, installs it in `/Applications` and launches it. `./package.
 ## Support
 
 If this helped you get your phone: [buy me a coffee](https://buymeacoffee.com/b2fhmmps6yc).
+
+## License
+
+[MIT](LICENSE)
